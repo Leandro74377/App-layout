@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">App Layout</string>
+    <string name="enter_text">Ingresa el texto:</string>
+    <string name="send">Enviar</string>
+    <string name="received_text">Texto recibido:</string>
+</resources>
